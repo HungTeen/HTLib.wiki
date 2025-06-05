@@ -9,6 +9,7 @@
 └── data
     └── mod_id
         └── htlib
+            ├── raid_item
             ├── raid
             ├── wave
             ├── spawn
@@ -18,6 +19,19 @@
 
 ---
 
+# 袭击物品
+| item_setting | 物品设置 | 物品相关设置。 |
+| --- | --- | --- |
+| dummy_entity_type | 虚拟实体类型 | 暂时用处不大，填 htlib:default_raid。 |
+| raid | 注册名 | 物品触发的袭击的注册名。 |
+
+
+## 物品设置
+| name | 字符串 | 袭击物品的别名。 |
+| --- | --- | --- |
+| model | 字符串 | 袭击物品的模型。 |
+| colors | list | 袭击物品各个贴图的颜色。 |
+| texts | list | 袭击物品的相应描述。 |
 # 袭击组件
 | 类型 | 描述 |
 | --- | --- |
@@ -176,7 +190,7 @@
 | htlib:event | 事件结果 |
 | htlib:function | 函数结果 |
 | htlib:command | 命令结果 |
-
+| htlib:clear_raider | 移除袭击者结果 |
 
 ## 物品结果
 | 字段 | 类型 | 描述 |
@@ -219,3 +233,7 @@
 | defender_command | string | 是否触发针对防卫者的命令，默认为空。 |
 | raider_command | string | 是否触发针对袭击者的命令，默认为空。 |
 
+## 移除袭击者结果
+| 字段 | 类型 | 描述 |
+| --- | --- | --- |
+| clear_tick | int | 在哪个tick移除，默认为0。 |
