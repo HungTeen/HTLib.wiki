@@ -84,9 +84,9 @@ Using commands to summon raids can be inconvenient, so the mod also provides a w
 }
 ```
 
-The above defines an item with a custom model that can summon a raid.
+The above first_raid_item.json defines an item with a custom model that can summon a raid.
 
-To ensure this model loads correctly, you also need to add the following JSON to assets/mod_id/extra_models/:
+To ensure this model loads correctly, you also need to add the following first_raid_item.json to assets/mod_id/extra_models/:
 
 ```plain
 {
@@ -96,7 +96,7 @@ To ensure this model loads correctly, you also need to add the following JSON to
 }
 ```
 
-And the actual item model should be placed under assets/mod_id/models/item/, like this:
+And the actual item model should be placed under assets/mod_id/models/item/first_raid_item.json, like this:
 
 ```plain
 {
